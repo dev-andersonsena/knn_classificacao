@@ -1,0 +1,18 @@
+K-Nearest Neighbors Classifier
+
+
+## Objectives
+
+After completing this lab you will be able to:
+
+*   Use K-Nearest neighbors to classify data
+*   Apply KNN classifier on a real world data set 
+
+
+## Import the libraries
+
+!pip install numpy==2.2.0
+!pip install pandas==2.2.3
+!pip install scikit-learn==1.6.0
+!pip install matplotlib==3.9.3
+!pip install seaborn==0.13.2
